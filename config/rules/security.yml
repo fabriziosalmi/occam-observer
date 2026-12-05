@@ -50,6 +50,7 @@ patterns_security:
   # --- 7. Generic Credentials (Strict Context) ---
   # Rileva solo variabili tipiche (password, secret, token) seguite da assegnazione forte
   # e da un valore lungo almeno 16 caratteri alfanumerici senza spazi (alta entropia approssimata).
+  # slopless-disable-next-line VBC-001 -- documentation of what the rule catches, not a credential
   # Esempio catturato: DB_PASSWORD = "S0m3V3ryL0ngP4ssw0rd!"
   # Esempio escluso (Falso Positivo): password = user_input
   - "(?i)(password|passwd|secret|api_key|token)[-_a-zA-Z0-9]*[ \t]*[:=][ \t]*['\"][A-Za-z0-9\\-_!@#\\$%^&*]{16,}['\"]"
