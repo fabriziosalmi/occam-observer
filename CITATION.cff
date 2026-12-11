@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: "If you use occam-observer in research, benchmarks, or production documentation, please cite it as below."
+title: "occam-observer"
+abstract: "An Out-of-Band, Event-Driven Git Telemetry Daemon"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/occam-observer"
+url: "https://github.com/fabriziosalmi/occam-observer"
+license: "MIT"
+version: "0.3.0"
+date-released: "2026-11-04"
+keywords:
+  - "daemon"
+  - "git"
+  - "observability"
+  - "telemetry"
+  - "developer-tools"
+  - "devops"
+  - "git-hooks"
+  - "monitoring"
+  - "shell"
+  - "automation"
+  - "cli"
+  - "open-source"
